@@ -1,0 +1,7 @@
+hosts:
+  webserver:
+    ssh_address: 10.21.0.122
+    ssh_port: 22
+    identifier:
+      ssh_user: quent_debian
+      ssh_password: "123456789"
